@@ -22,7 +22,7 @@ In order to use new branch:
 1. Open GIT Bash (from start menu)
 2. Enter project working directory: use command: cd path\to\project
 3. Make sure you have commited all the changes or reverted changes you won't need. Use command: git status
-4. checkout desired branch. Use commands: 
-          git fetch
+4. checkout desired branch. Use commands: <br />
+          git fetch <br />
           git checkout ${chosen_branch_name}
 5. Run application, work, commit, and have fun!
