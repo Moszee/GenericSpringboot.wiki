@@ -1,3 +1,5 @@
+Prerequisites: https://www.postgresql.org/download/windows/ get and install!
+
 Welcome to the GenericSpringboot wiki!
 
 We will be working on branches :)  Branches are like different version of the same repository... 
